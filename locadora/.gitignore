@@ -1,0 +1,16 @@
+# Ignora arquivos compilados do Java
+*.class
+*.jar
+
+# Ignora pasta de build do IntelliJ / Eclipse
+out/
+bin/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Ignora arquivos do sistema operacional
+.DS_Store
+Thumbs.db
