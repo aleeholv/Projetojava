@@ -1,7 +1,7 @@
 package model;
 
-import model.Persistivel;
-import model.ArquivoNaoEncontradoException;
+import exeptions.ArquivoNaoEncontradoException;
+import interfaces.Persistivel;
 
 import java.io.*;
 import java.nio.file.*;

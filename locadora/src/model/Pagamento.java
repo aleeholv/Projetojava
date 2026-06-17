@@ -1,5 +1,7 @@
 package model;
 
+import interfaces.Pagavel;
+
 public abstract class Pagamento implements Pagavel {
 
     protected double valor;

@@ -1,4 +1,4 @@
-package model;
+package exeptions;
 
 public class LocacaoInvalidaException
         extends Exception {

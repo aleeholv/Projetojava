@@ -1,4 +1,4 @@
-package model;
+package exeptions;
 
 public class FilmeNaoEncontradoException extends Exception {
     public FilmeNaoEncontradoException(String mensagem) {

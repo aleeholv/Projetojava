@@ -1,4 +1,4 @@
-package model;  // era: package interfaces;
+package interfaces;  // era: package interfaces;
 
 public interface Autenticavel {
     boolean realizarLogin(String usuario, String senha);
