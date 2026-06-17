@@ -1,7 +1,7 @@
 package view;
 
 import controller.FuncionarioController;
-import model.LoginInvalidoException;
+import exeptions.LoginInvalidoException;
 import model.Funcionario;
 import java.util.ArrayList;
 import java.util.Scanner;

@@ -1,4 +1,4 @@
-package exceptions;
+package exeptions;
 
 public class ClienteNaoEncontradoException extends Exception {
 

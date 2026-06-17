@@ -1,4 +1,4 @@
-package model;
+package exeptions;
 
 public class ArquivoNaoEncontradoException extends Exception {
     public ArquivoNaoEncontradoException(String mensagem) {

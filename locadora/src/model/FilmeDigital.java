@@ -1,6 +1,6 @@
 package model;
 
-import model.Reproduzivel;
+import interfaces.Reproduzivel;
 
 public class FilmeDigital extends Filme implements Reproduzivel {
 

@@ -1,6 +1,6 @@
 package model;
 
-import model.ArquivoNaoEncontradoException;
+import exeptions.ArquivoNaoEncontradoException;
 
 import java.io.*;
 import java.nio.file.*;

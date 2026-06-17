@@ -2,7 +2,7 @@ package controller;
 
 import model.Cliente;
 import model.Endereco;
-import exceptions.ClienteNaoEncontradoException;
+import exeptions.ClienteNaoEncontradoException;
 import java.util.ArrayList;
 
 public class ClienteController {

@@ -3,7 +3,7 @@ package controller;
 import model.Cargo;
 import model.Funcionario;
 import model.Permissao;
-import model.LoginInvalidoException;
+import exeptions.LoginInvalidoException;
 import java.util.ArrayList;
 
 public class FuncionarioController {

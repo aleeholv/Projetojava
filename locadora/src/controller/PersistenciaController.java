@@ -4,7 +4,7 @@ import model.PersistenciaDados;
 import model.Backup;
 import model.LogSistema;
 import view.PersistenciaView;
-import model.ArquivoNaoEncontradoException;
+import exeptions.ArquivoNaoEncontradoException;
 
 public class PersistenciaController {
 

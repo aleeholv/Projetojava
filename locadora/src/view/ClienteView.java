@@ -1,7 +1,7 @@
 package view;
 
 import controller.ClienteController;
-import exceptions.ClienteNaoEncontradoException;
+import exeptions.ClienteNaoEncontradoException;
 import model.Cliente;
 import java.util.ArrayList;
 import java.util.Scanner;
