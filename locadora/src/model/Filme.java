@@ -2,12 +2,10 @@ package model;
 
 public abstract class Filme {
 
-
     private int id;
     private String nome;
     private int anoLancamento;
     private String diretor;
-
 
     public Filme(int id, String nome, int anoLancamento, String diretor) {
         this.id = id;
@@ -15,7 +13,6 @@ public abstract class Filme {
         this.anoLancamento = anoLancamento;
         this.diretor = diretor;
     }
-
 
     public int getId() { return id; }
     public void setId(int id) { this.id = id; }
@@ -29,9 +26,9 @@ public abstract class Filme {
     public String getDiretor() { return diretor; }
     public void setDiretor(String diretor) { this.diretor = diretor; }
 
-
     public abstract void exibirDetalhes();
 
+    public abstract double getPrecoLocacao();
 
     @Override
     public String toString() {
