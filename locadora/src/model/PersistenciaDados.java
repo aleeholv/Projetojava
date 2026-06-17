@@ -25,7 +25,6 @@ public class PersistenciaDados implements Persistivel, Serializable {
     public String carregarArquivo(String nomeArquivo) throws ArquivoNaoEncontradoException {
         Path caminho = Paths.get(PASTA + nomeArquivo);
 
-        // Verifica se o arquivo existe antes de tentar ler
         if (!Files.exists(caminho)) {
             throw new ArquivoNaoEncontradoException("Arquivo não encontrado: " + nomeArquivo);
         }

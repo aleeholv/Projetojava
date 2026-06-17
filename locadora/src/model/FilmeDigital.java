@@ -6,17 +6,14 @@ public class FilmeDigital extends Filme implements Reproduzivel {
 
     private String formatoArquivo;
     private double tamanhoGB;
-    // 1. ADICIONAMOS O ATRIBUTO DE PREÇO AQUI:
     private double precoLocacao;
-
-    // 2. ADICIONAMOS O PREÇO NO CONSTRUTOR TAMBÉM:
     public FilmeDigital(int id, String nome, int anoLancamento, String diretor,
                         String formatoArquivo, double tamanhoGB, double precoLocacao) {
 
         super(id, nome, anoLancamento, diretor);
         this.formatoArquivo = formatoArquivo;
         this.tamanhoGB = tamanhoGB;
-        this.precoLocacao = precoLocacao; // Inicializa o preço
+        this.precoLocacao = precoLocacao;
     }
 
     @Override
