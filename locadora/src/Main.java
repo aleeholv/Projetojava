@@ -61,14 +61,14 @@ public class Main {
 
     private static void exibirMenuPrincipal() {
         System.out.println("\n================= MENU PRINCIPAL =================");
-        System.out.println("1 - Login                 [Pessoa 1]");
-        System.out.println("2 - Clientes               [Pessoa 1]");
-        System.out.println("3 - Funcionarios           [Pessoa 1]");
-        System.out.println("4 - Filmes                 [Pessoa 2]");
-        System.out.println("5 - Categorias             [Pessoa 2]");
-        System.out.println("6 - Locacoes               [Pessoa 3]");
-        System.out.println("7 - Pagamentos             [Pessoa 3]");
-        System.out.println("8 - Relatorios             [Pessoa 4]");
+        System.out.println("1 - Login");
+        System.out.println("2 - Clientes");
+        System.out.println("3 - Funcionarios");
+        System.out.println("4 - Filmes");
+        System.out.println("5 - Categorias");
+        System.out.println("6 - Locacoes");
+        System.out.println("7 - Pagamentos");
+        System.out.println("8 - Relatorios");
         System.out.println("0 - Sair");
         System.out.println("====================================================");
     }
