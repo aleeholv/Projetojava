@@ -4,16 +4,14 @@ public class FilmeFisico extends Filme {
 
     private String tipoMidia;
     private String localizacao;
-    // 1. ADICIONAMOS O ATRIBUTO DE PREÇO AQUI:
     private double precoLocacao;
 
-    // 2. ADICIONAMOS O PREÇO NO CONSTRUTOR TAMBÉM:
     public FilmeFisico(int id, String nome, int anoLancamento, String diretor,
                        String tipoMidia, String localizacao, double precoLocacao) {
         super(id, nome, anoLancamento, diretor);
         this.tipoMidia = tipoMidia;
         this.localizacao = localizacao;
-        this.precoLocacao = precoLocacao; // Inicializa o preço
+        this.precoLocacao = precoLocacao;
     }
 
     @Override
