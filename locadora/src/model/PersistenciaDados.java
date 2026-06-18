@@ -13,7 +13,7 @@ public class PersistenciaDados implements Persistivel, Serializable {
 
     public void salvarArquivo(String nomeArquivo, String conteudo) throws ArquivoNaoEncontradoException {
         try {
-            Files.createDirectories(Paths.get(PASTA)); // cria pasta se não existir
+            Files.createDirectories(Paths.get(PASTA));
             FileWriter writer = new FileWriter(PASTA + nomeArquivo);
             writer.write(conteudo);
             writer.close();
